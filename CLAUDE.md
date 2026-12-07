@@ -154,6 +154,7 @@ Instaladas em `~/.claude/skills/`:
 | `lesson` | Aula visual em HTML sobre um conceito em `~/Documentos/lessons/<projeto>/<slug>/lesson.html` (uma subpasta por repo; `geral` fora de repo), do problema real até o nome técnico, com fontes primárias. | manual (`/lesson`) |
 | `quiz` | Quiz socrático sobre PR, código, doc ou conceito: uma pergunta com nota por vez, para conferir se eu entendo o que estou aprovando ou usando. Só leitura. | manual (`/quiz`) |
 | `spaced-repetition` | Flashcards com active recall: perguntas novas a cada revisão, datas pelo FSRS. Precisa do pacote `fsrs` num venv (não instala sozinho). | manual (`/spaced-repetition`) |
+| `arch-maps` | Mapas de arquitetura gerados por script (LLD, fluxos, HLD, banner) em `docs/architecture/` e `docs/assets/`, renderizados pelo Chrome headless e conferidos imagem por imagem. | manual (`/arch-maps`) |
 | `codebase-design` | Vocabulário de design de módulos (module, interface, depth, seam, adapter, leverage, locality). Consultada pelas outras. | automática |
 | `grilling` | Interroga um plano em rodadas até esvaziar a árvore de decisão. | automática |
 
