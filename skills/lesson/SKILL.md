@@ -18,7 +18,7 @@ Uma **aula** é um único arquivo HTML autocontido que ensina um conceito, come�
 
 2. **Pesquisa.** Leia o material que o usuário passou e encontre 1–3 **fontes primárias** (docs oficiais, o paper, o post do próprio criador). Nunca confie no conhecimento de memória: toda afirmação da aula vem de uma fonte lida nesta sessão. Pronto quando você tem as fontes e o único exemplo concreto sobre o qual a aula vai rodar.
 
-3. **Escreva** `./lessons/<slug>/lesson.html`, na língua do pedido (ou `--lang`), no estilo de [`STYLE.md`](STYLE.md). Claro por padrão; `--dark` usa o tema escuro.
+3. **Escreva** `~/Documentos/lessons/<slug>/lesson.html`, fora de qualquer repositório, na língua do pedido (ou `--lang`), no estilo de [`STYLE.md`](STYLE.md). Claro por padrão; `--dark` usa o tema escuro.
 
    Abra com o **mapa**: um diagrama, logo abaixo do título, mostrando o mundo onde o conceito vive (um sistema, um processo, um time), com o conceito destacado como a peça que ele acrescenta. 4–7 elementos, só rótulos, legível de relance. O mapa orienta; a escada explica.
 

@@ -151,7 +151,7 @@ Instaladas em `~/.claude/skills/`:
 | `verification-planning` | Antes de implementar mudança não trivial, define as afirmações e a evidência que prova cada uma; depois, relata o que ficou provado. | manual (`/verification-planning`) |
 | `reflect` | Procura nas sessões passadas correção ou pedido que se repete e propõe a menor mudança no toolkit (regra, skill, hook ou nada). Não aplica. | manual (`/reflect`) |
 | `pr-review` | Revisa PR contra um critério de pronto fechado e entrega rascunho com veredito (APROVADO mesmo com observações). Não posta no PR. | manual (`/pr-review`) |
-| `lesson` | Aula visual em HTML sobre um conceito em `./lessons/<slug>/lesson.html`, do problema real até o nome técnico, com fontes primárias. | manual (`/lesson`) |
+| `lesson` | Aula visual em HTML sobre um conceito em `~/Documentos/lessons/<slug>/lesson.html`, do problema real até o nome técnico, com fontes primárias. | manual (`/lesson`) |
 | `quiz` | Quiz socrático sobre PR, código, doc ou conceito: uma pergunta com nota por vez, para conferir se eu entendo o que estou aprovando ou usando. Só leitura. | manual (`/quiz`) |
 | `codebase-design` | Vocabulário de design de módulos (module, interface, depth, seam, adapter, leverage, locality). Consultada pelas outras. | automática |
 | `grilling` | Interroga um plano em rodadas até esvaziar a árvore de decisão. | automática |
