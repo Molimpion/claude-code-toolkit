@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+data="${SPACED_REPETITION_HOME:-$HOME/.claude/spaced-repetition}"
+mkdir -p "$data"
+exec flock "$data/.lock" node "$(dirname "$(readlink -f "$0")")/sr.mjs" "$@"

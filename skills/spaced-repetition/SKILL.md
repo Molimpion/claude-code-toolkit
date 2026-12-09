@@ -12,11 +12,13 @@ argument-hint: "[add <tópico> | list | <tópico>]"
 
 Mantenha vivo o que o usuário aprendeu: a **repetição espaçada** decide *quando* um card volta, o **active recall** é *como* ele é revisado. Um **card** guarda um conceito e seus pontos; a cada revisão você escreve uma pergunta nova para ele.
 
-`scripts/sr.py`, ao lado deste arquivo, é dono dos cards, da fila, dos limites e de todas as datas. Repasse a saída dele como veio. Rode sem argumentos para ver o uso; mande JSON por um heredoc entre aspas (`<<'EOF'`). Fale a língua do usuário.
+`scripts/sr`, ao lado deste arquivo, é dono dos cards, da fila, dos limites e de todas as datas. Repasse a saída dele como veio. Rode sem argumentos para ver o uso; mande JSON por um heredoc entre aspas (`<<'EOF'`). Fale a língua do usuário.
 
 ## Pré-requisito
 
-O `sr.py` depende do pacote `fsrs` num venv próprio e **não instala nada sozinho**. Se ele sair com `fsrs not installed`, pare, mostre ao usuário o comando que a mensagem traz e espere ele rodar ou autorizar. Nunca rode o `pip install` por conta própria.
+O `sr` roda em Node (o mesmo runtime do Claude Code, presente no host e em todo devcontainer) e trava os dados com `flock` enquanto lê e grava, então sessões simultâneas não perdem nota. Os cards e a biblioteca `ts-fsrs` ficam em `~/.claude/spaced-repetition/`, pasta montada em todo devcontainer: host e containers veem os mesmos cards.
+
+O `sr` **não instala nada sozinho**. Se ele sair com `ts-fsrs not installed`, pare, mostre ao usuário o comando que a mensagem traz e espere ele rodar ou autorizar. Nunca rode o `npm install` por conta própria.
 
 | Argumento | Faça |
 |---|---|

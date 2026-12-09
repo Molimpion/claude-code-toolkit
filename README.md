@@ -29,7 +29,7 @@ As skills são agnósticas de stack: detectam a linguagem em runtime e leem o co
 | `pr-review` | orquestradora | Revisa PR contra um critério de pronto fechado (task, ADRs, lista de falhas, sabotagem, portão) e entrega rascunho com veredito; a segunda rodada só confere o que foi pedido | autoral |
 | `lesson` | orquestradora | Aula visual em HTML sobre um conceito, do problema real até o nome técnico, com mapa, glossário, perguntas e fontes primárias | adaptada de YudiG12/ganeko-skills |
 | `quiz` | orquestradora | Quiz socrático sobre PR, código, doc ou conceito, uma pergunta com nota por vez, para conferir se eu entendo o que estou aprovando ou usando | adaptada de YudiG12/ganeko-skills |
-| `spaced-repetition` | orquestradora | Revisão no estilo Anki com active recall: perguntas novas a cada revisão, datas calculadas pelo FSRS em `scripts/sr.py` | adaptada de YudiG12/ganeko-skills |
+| `spaced-repetition` | orquestradora | Revisão no estilo Anki com active recall: perguntas novas a cada revisão, datas calculadas pelo FSRS (`ts-fsrs`) em `scripts/sr`; cards em `~/.claude/spaced-repetition/`, compartilhados entre host e devcontainers | adaptada de YudiG12/ganeko-skills |
 | `arch-maps` | orquestradora | Mapas de arquitetura gerados por script (LLD, um mapa por fluxo, HLD, banner do README), renderizados em PNG pelo Chrome headless e conferidos imagem por imagem | adaptada de YudiG12/ganeko-skills |
 | `codebase-design` | primitivo | Vocabulário de design de módulos (depth, seam, adapter, leverage, locality) | adaptada de mattpocock/skills |
 | `grilling` | primitivo | Interroga um plano em rodadas até esvaziar a árvore de decisão | adaptada de mattpocock/skills |
