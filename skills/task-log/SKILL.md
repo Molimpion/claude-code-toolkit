@@ -1,6 +1,7 @@
 ---
 name: task-log
 description: Gera um registro de aprendizado ao final de uma task — o que mudou, quais decisões foram tomadas, em que ordem ler o código e perguntas de verificação. Use quando o usuário terminar uma unidade de trabalho e pedir para registrar, documentar ou entender o que foi feito. NÃO use para gerar descrição de PR, mensagem de commit ou changelog — para isso use a skill change-summary.
+disable-model-invocation: true
 ---
 
 # task-log
