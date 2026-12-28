@@ -11,7 +11,7 @@ argument-hint: "[lld | flows | hld | banner]"
   Ícones: Simple Icons (CC0) e Lucide (ISC, ver THIRD_PARTY_LICENSES/lucide-icons-ISC.txt)
 -->
 
-Todo **mapa de arquitetura** sai de um ciclo **script → render → olhar**: Python escreve SVG/HTML, o Chrome headless renderiza PNG em 2x, e você abre cada PNG antes de alguém ver. O script é a fonte da verdade; o PNG é o que aparece em todo lugar.
+Todo **mapa de arquitetura** sai de um ciclo **script → render → olhar**: Python escreve SVG/HTML, um navegador Chromium headless renderiza PNG em 2x, e você abre cada PNG antes de alguém ver. O script é a fonte da verdade; o PNG é o que aparece em todo lugar.
 
 | Mapa | Para | Script | Saída |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Todo **mapa de arquitetura** sai de um ciclo **script → render → olhar**: Py
 | **HLD** | a primeira olhada de quem chega (topo do README) | `docs/assets/build.py` | `hld-light.png` |
 | **Banner** | o topo do README | `docs/assets/build.py` | `banner.png` |
 
-Requer Python 3 (só biblioteca padrão) e Google Chrome ou Chromium. O `render.sh` procura `google-chrome`, depois `chromium`; a variável `CHROME` aponta outro binário.
+Requer Python 3 (só biblioteca padrão) e um navegador baseado em Chromium. O `render.sh` procura, nesta ordem, `google-chrome`, `chromium`, `brave-browser` e `microsoft-edge`, e para com erro se não achar nenhum; Firefox não serve. A variável `CHROME` aponta outro binário.
 
 ## Passos
 
