@@ -141,7 +141,7 @@ Instaladas em `~/.claude/skills/`:
 
 | Skill | O que faz | Invocação |
 |---|---|---|
-| `tdd` | Ciclo red-green: um teste que falha por vez, depois a implementação mínima. Detecta Java/Node e roda a suíte antes de começar. | manual (`/tdd`) |
+| `tdd` | Ciclo red-green: um teste que falha por vez, depois a implementação mínima. Detecta Java/Node/Python e roda a suíte antes de começar. | manual (`/tdd`) |
 | `arch-review` | Encontra módulos rasos e propõe aprofundamento. Escopo por hot spot do git log. | manual (`/arch-review`) |
 | `sec-review` | Auditoria de segurança do repositório, ancorada no OWASP Top 10, com filtro anti-falso-positivo. Propõe correção, nunca aplica. | manual (`/sec-review`) |
 | `change-summary` | Descrição de PR, mensagem de commit ou entrada de changelog, seguindo a convenção que o projeto já usa. | manual (`/change-summary`) |

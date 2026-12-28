@@ -8,7 +8,7 @@ description: >
   Para revisar teste já escrito, use /code-review.
 disable-model-invocation: true
 argument-hint: [comportamento a implementar]
-allowed-tools: Bash(npm test *) Bash(npx vitest *) Bash(mvn test *) Bash(mvn -q test *) Bash(./gradlew test *)
+allowed-tools: Bash(npm test *) Bash(npx vitest *) Bash(mvn test *) Bash(mvn -q test *) Bash(./gradlew test *) Bash(pytest *) Bash(python -m pytest *) Bash(python3 -m pytest *) Bash(.venv/bin/python -m pytest *) Bash(uv run pytest *) Bash(poetry run pytest *)
 ---
 
 <!--
@@ -30,7 +30,7 @@ consultar antes e durante, não depois.
 ## Step 0 — Detectar stack e confirmar a suíte (obrigatório, antes de tudo)
 
 ```bash
-ls package.json pom.xml build.gradle build.gradle.kts pyproject.toml 2>/dev/null
+ls package.json pom.xml build.gradle build.gradle.kts pyproject.toml requirements.txt pytest.ini 2>/dev/null
 ```
 
 | Encontrado | Carregar | Comando base |
@@ -38,6 +38,7 @@ ls package.json pom.xml build.gradle build.gradle.kts pyproject.toml 2>/dev/null
 | `package.json` | `stacks/node.md` | ler o script `test` do manifesto |
 | `pom.xml` | `stacks/java.md` | `mvn -q test` |
 | `build.gradle` / `.kts` | `stacks/java.md` | `./gradlew test` |
+| `pyproject.toml` / `requirements.txt` / `pytest.ini` | `stacks/python.md` | `pytest -q`, com o prefixo do ambiente |
 | nenhum / ambíguo | — | **perguntar** antes de escrever qualquer teste |
 
 Monorepo (`workspaces`, `turbo.json`, `pnpm-workspace.yaml`, módulos Maven):
