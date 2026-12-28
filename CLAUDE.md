@@ -69,8 +69,10 @@ Comunicação sempre em **português do Brasil**.
 - **Pensar antes de codar.** Nenhuma implementação começa antes das decisões de
   design estarem explícitas. Declare as presunções assumidas; se algo estiver
   incerto, pergunte em vez de adivinhar.
-- **Uma task por vez.** Não pule pra frente nem gere várias etapas de uma vez.
-  Espere confirmação de que a anterior funcionou.
+- **Pergunte o ritmo antes de começar.** Em trabalho com mais de uma etapa, liste
+  as etapas e pergunte se deve fazer direto ou em partes. Direto: faça todas e
+  explique as decisões no fim. Em partes: faça uma, pare e espere a confirmação de
+  que funcionou antes da próxima.
 - **Mudanças cirúrgicas.** Mexa só no que a task pede. Nada de refatorar de
   carona.
 - **Pare quando inventar uma regra de negócio.** Ao escrever uma condição,
@@ -96,6 +98,8 @@ Comunicação sempre em **português do Brasil**.
   response separados da entidade. É o que impede senha, hash ou campo interno
   vazarem numa serialização automática.
 - **Sem `any` em TypeScript.** Tipo difícil é sinal pra pensar, não pra escapar.
+- **Type hints em Python.** Toda assinatura de função tem tipo nos parâmetros e no
+  retorno, sem `Any`.
 - **Bug reportado: reproduza antes de corrigir.** Primeiro um teste que falha
   pelo motivo relatado, depois a causa raiz explicada, só então a correção. Se
   não reproduzir, pare e diga — não corrija por palpite. Exceção: o que não
